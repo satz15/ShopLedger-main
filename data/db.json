@@ -1,5 +1,5 @@
 {
-  "nextOrderId": 1009,
+  "nextOrderId": 1010,
   "nextSettlementId": 505,
   "products": [
     {
@@ -70,7 +70,7 @@
       "unit": "jar",
       "hsn": "0405",
       "price": 450,
-      "stock": 1,
+      "stock": 0,
       "reserved": 0,
       "reorderLevel": 5
     },
@@ -449,6 +449,29 @@
       "discount": 0,
       "tax": 90,
       "total": 590
+    },
+    {
+      "id": 1009,
+      "date": "05/12/2026",
+      "customer": "Walk-in",
+      "customerId": null,
+      "paymentMode": "cash",
+      "status": "pending",
+      "items": [
+        {
+          "id": 6,
+          "sku": "DRY-001",
+          "name": "A2 Gir Cow Ghee 500ml",
+          "hsn": "0405",
+          "price": 450,
+          "qty": 1
+        }
+      ],
+      "coupon": "",
+      "subtotal": 450,
+      "discount": 0,
+      "tax": 54,
+      "total": 504
     }
   ],
   "settlements": [
@@ -490,6 +513,11 @@
     }
   ],
   "auditLog": [
+    {
+      "ts": "2026-12-05T07:27:59.599Z",
+      "action": "ORDER_CREATED",
+      "details": "Order #1009 (Walk-in) ₹504.00"
+    },
     {
       "ts": "2022-03-15T14:22:10.000Z",
       "action": "ORDER_CREATED",
